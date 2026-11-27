@@ -1,0 +1,28 @@
+/* Casa Brava — base: tokens, fonts, reset, type */
+@font-face{font-family:"Gloock";src:url("../fonts/gloock.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-wght.woff2") format("woff2");font-weight:300 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-wght-italic.woff2") format("woff2");font-weight:300 900;font-style:italic;font-display:swap}
+:root{
+	--cb-cream:#FBF4E4;--cb-cream-2:#F3E6C9;--cb-ink:#231712;--cb-ink-2:#3A2A22;--cb-red:#C83E2B;--cb-red-2:#A93222;--cb-olive:#4A5D3B;--cb-olive-2:#3B4B2F;
+	--cb-line:rgba(35,23,18,.22);--cb-muted:#6B5A4E;
+	--cb-display:"Gloock",Georgia,"Times New Roman",serif;--cb-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+	--cb-wrap:1240px;--cb-gutter:clamp(1.25rem,4vw,2.75rem);
+	--cb-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .14 0 0 0 0 .09 0 0 0 0 .07 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:6rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--cb-cream) var(--cb-grain);color:var(--cb-ink);font:400 1.0625rem/1.6 var(--cb-body);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-color:var(--cb-red);text-decoration-thickness:2px;text-underline-offset:.22em}
+a:hover{color:var(--cb-red)}
+h1,h2,h3,h4{margin:0;font-family:var(--cb-display);font-weight:400;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--cb-red);outline-offset:3px}
+abbr[title]{text-decoration:none;cursor:help}
+address{font-style:normal}
+.screen-reader-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+.cb-skip{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--cb-ink);color:var(--cb-cream);padding:.6rem 1rem}
+.cb-skip:focus{top:1rem}
+.cb-main:focus{outline:none}
+::selection{background:var(--cb-red);color:var(--cb-cream)}

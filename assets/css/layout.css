@@ -1,0 +1,46 @@
+/* Casa Brava — layout */
+.cb-wrap{width:min(100% - 2*var(--cb-gutter),var(--cb-wrap));margin-inline:auto}
+.cb-wrap--narrow{--cb-wrap:760px}
+.cb-tonight{background:var(--cb-ink);color:var(--cb-cream);font-size:.86rem}
+.cb-tonight__inner{display:flex;align-items:center;justify-content:center;gap:.9rem;margin-block:0;padding-block:.55rem;flex-wrap:wrap;text-align:center}
+.cb-tonight strong{font-weight:700;letter-spacing:.02em}
+.cb-tonight__note{opacity:.7}
+.cb-tonight__dot{width:8px;height:8px;border-radius:50%;background:#7FBF5A;box-shadow:0 0 0 3px rgba(127,191,90,.25)}
+.cb-tonight.is-closed .cb-tonight__dot{background:var(--cb-red);box-shadow:none}
+.cb-header{position:sticky;top:0;z-index:40;background:rgba(251,244,228,.94);backdrop-filter:blur(8px);border-bottom:3px double var(--cb-ink)}
+.cb-header__inner{display:flex;align-items:center;gap:2rem;min-height:4.75rem}
+.cb-brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.cb-brand__emblem{width:46px;height:46px;color:var(--cb-ink)}
+.cb-brand__emblem .cb-emblem__ring{display:none}
+.cb-brand__name{font-family:var(--cb-display);font-size:1.75rem;line-height:1;letter-spacing:-.01em}
+.cb-nav{margin-left:auto}
+.cb-menu{display:flex;gap:2rem;list-style:none;margin:0;padding:0}
+.cb-menu a{text-decoration:none;font-weight:600;font-size:.95rem}
+.cb-menu a:hover{text-decoration:underline}
+.cb-toggle{display:none;margin-left:auto;font:700 .9rem var(--cb-body);background:var(--cb-cream);border:2px solid var(--cb-ink);border-radius:999px;padding:.5rem 1.1rem;color:var(--cb-ink);cursor:pointer}
+.cb-drawer{padding:1rem var(--cb-gutter) 1.5rem;border-top:1px solid var(--cb-line)}
+.cb-drawer__menu{list-style:none;margin:0 0 1.25rem;padding:0}
+.cb-drawer__menu a{display:block;font-family:var(--cb-display);font-size:2rem;padding:.4rem 0;text-decoration:none;border-bottom:1px dashed var(--cb-line)}
+@media (max-width:900px){.cb-nav,.cb-header .cb-header__cta{display:none}.cb-toggle{display:inline-flex}.cb-tonight__note{display:none}}
+@media (min-width:901px){.cb-drawer{display:none!important}}
+
+.cb-section{padding-block:clamp(4rem,9vw,7rem)}
+.cb-section__head{text-align:center;max-width:720px;margin:0 auto clamp(2rem,4vw,3rem)}
+.cb-section__title{font-size:clamp(2.6rem,6vw,4.8rem)}
+.cb-section__intro{color:var(--cb-muted);font-size:1.1rem;margin:1rem auto 0;max-width:56ch}
+.cb-eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cb-red);margin-bottom:1rem}
+.cb-eyebrow a{text-decoration:none}
+
+.cb-footer{background:var(--cb-ink) var(--cb-grain);color:#E8DCC4;padding-block:4.5rem 2rem;font-size:.95rem}
+.cb-footer__grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.5rem}
+.cb-footer__brand{display:flex;gap:1.25rem;align-items:center}
+.cb-footer__emblem{width:120px;flex:none;color:var(--cb-cream)}
+.cb-footer__brand p{max-width:26ch;margin:0;font-family:var(--cb-display);font-size:1.3rem;line-height:1.25;color:var(--cb-cream)}
+.cb-footer__h{font-family:var(--cb-body);font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#E9927F;margin-bottom:.9rem}
+.cb-footer a{text-decoration:none}
+.cb-footer a:hover{color:var(--cb-cream);text-decoration:underline}
+.cb-footer a[href^="tel"]{white-space:nowrap}
+.cb-footer__menu{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.cb-footer__base{margin-top:3.5rem;padding-top:1.5rem;border-top:1px dashed rgba(232,220,196,.3);font-size:.8rem;opacity:.75}
+@media (max-width:900px){.cb-footer__grid{grid-template-columns:1fr 1fr}.cb-footer__brand{grid-column:1/-1}}
+@media (max-width:520px){.cb-footer__grid{grid-template-columns:1fr}.cb-footer__emblem{width:90px}}

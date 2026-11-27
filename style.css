@@ -1,0 +1,16 @@
+/*
+Theme Name:        Casa Brava
+Theme URI:         https://casabrava.example/
+Author:            James Fletty
+Description:       A hand-built, tactile theme for a wood-fired bistro and natural wine bar. Dish post type with course and dietary taxonomies, a native price / pairing / allergen meta box, a live course and dietary menu filter that works without JavaScript, Customizer controls for nightly hours and a private-dining banner, theme.json tokens, and zero page-builder or jQuery dependencies.
+Version:           1.0.0
+Requires at least: 6.5
+Tested up to:      6.7
+Requires PHP:      8.1
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       casa-brava
+Tags:              food-and-drink, one-column, custom-colors, custom-menu, editor-style, translation-ready, accessibility-ready
+*/
+
+/* Front-end styles live in assets/css/ and are enqueued from inc/assets.php. */
